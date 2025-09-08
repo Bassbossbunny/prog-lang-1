@@ -1,0 +1,35 @@
+
+/*import fonts here*/
+
+*{
+    box-sizing: border-box;
+    }
+
+/* comment syntax reminder */
+
+/*
+calling a class: .class
+Calling an ID: #ID
+
+3 kinds of css. inline, linked, imbedded
+
+*/
+
+body {
+    p {
+         background-image:linear-gradient(to right, #eaeaea , #a1d7a3);
+        
+         color: #2a2525;    
+    }
+
+    article {
+        border: 4px solid #e2e2e2;
+        margin: 2rem;
+        /* margin sets space between or in relation to other containers*/
+        padding: 2rem;
+        /*space between container border and content withing the container*/
+
+    }
+
+   
+}
